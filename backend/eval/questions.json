@@ -1,0 +1,23 @@
+[
+  {"question": "how do I start the backend?",                "answerable": true},
+  {"question": "what command installs the dependencies?",    "answerable": true},
+  {"question": "how should I name my branch?",               "answerable": true},
+  {"question": "what do I do about a merge conflict?",       "answerable": true},
+  {"question": "how do I review someone else's pull request?","answerable": true},
+  {"question": "where does the API key live?",               "answerable": true},
+  {"question": "what does chunk overlap do?",                "answerable": true},
+  {"question": "what is RAG?",                               "answerable": true},
+  {"question": "uvicorn command not found",                  "answerable": true},
+  {"question": "what port does the frontend run on?",        "answerable": true},
+
+  {"question": "what is the capital of France?",             "answerable": false},
+  {"question": "tell me about quantum physics",              "answerable": false},
+  {"question": "who won the world cup in 2018?",             "answerable": false},
+  {"question": "give me a recipe for banana bread",          "answerable": false},
+  {"question": "what is the weather tomorrow?",              "answerable": false},
+  {"question": "how do I file my taxes?",                    "answerable": false},
+  {"question": "explain the offside rule",                   "answerable": false},
+  {"question": "what is my manager's phone number?",         "answerable": false},
+  {"question": "how many employees does this company have?", "answerable": false},
+  {"question": "when is the deadline for this assignment?",  "answerable": false}
+]
