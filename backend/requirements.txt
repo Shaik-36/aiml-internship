@@ -1,0 +1,10 @@
+# Pinned to exactly the versions this project was built and tested against.
+# If you change one, run the tests before you open a pull request.
+fastapi==0.165.1
+uvicorn[standard]==0.54.0
+httpx==0.29.0
+langchain-core==1.9.0
+langchain-text-splitters==1.2.0
+scikit-learn==1.9.1
+pydantic==2.13.5
+pytest==9.1.1
