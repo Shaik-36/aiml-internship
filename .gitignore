@@ -1,0 +1,25 @@
+# Never commit a key. This file is your safety net, not your plan.
+.env
+.env.*
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+.next/
+out/
+
+# Next writes this on its first run. It is not part of the project.
+AGENTS.md
+frontend/AGENTS.md
+
+# Editors and operating systems
+.DS_Store
+.vscode/
+.idea/
